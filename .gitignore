@@ -1,2 +1,16 @@
-
+# Maven and TotalCross build outputs
 target/
+/build/
+/out/
+/install/
+*.class
+*.tcz
+/*.jar
+/*.apk
+/*.aab
+/*.ipa
+
+# Eclipse files generated on Maven import
+/.classpath
+/.project
+/.settings/
